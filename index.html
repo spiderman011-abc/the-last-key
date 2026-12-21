@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE LAST KEY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game-container">
+
+    <header class="game-header">
+      <div>
+        <p class="eyebrow">AN INTERACTIVE ESCAPE ADVENTURE</p>
+        <h1>THE LAST KEY</h1>
+      </div>
+      <span class="level-tag">LEVEL 01</span>
+    </header>
+
+    <section class="game-screen">
+      <canvas id="gameCanvas" width="576" height="432"></canvas>
+
+      <div id="messageBox" class="message-box">
+        <p id="messageText">You wake up in an unfamiliar room...</p>
+        <button id="closeMessage">CONTINUE</button>
+      </div>
+    </section>
+
+    <section class="game-info">
+      <div>
+        <h3>INVENTORY</h3>
+        <div id="inventory">EMPTY</div>
+      </div>
+
+      <div class="objective">
+        <h3>CURRENT OBJECTIVE</h3>
+        <p id="objectiveText">Find a way to unlock the bedroom door.</p>
+      </div>
+    </section>
+
+    <section class="controls">
+      <p><b>MOVE</b> WASD / ARROW KEYS</p>
+      <p><b>INTERACT</b> E / SPACE</p>
+    </section>
+
+    <footer>
+      <p>THE LAST KEY © 2026 · A GIGI PROJECT</p>
+    </footer>
+
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
